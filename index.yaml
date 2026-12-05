@@ -4,6 +4,34 @@ entries:
   - annotations:
       kubebuilder.io/generated-by: kubebuilder
     apiVersion: v2
+    appVersion: 1.0.5
+    created: "2026-12-05T20:38:31.864126076Z"
+    description: A Helm chart to deploy dwpk, a development workspace platform for
+      Kubernetes
+    digest: 8d4462a3dcb4a2e8e82acbde6f190ce5ac16b58d810548f4557487ed34ece449
+    home: https://github.com/devops-ia/dwpk
+    keywords:
+    - kubernetes
+    - operator
+    - development
+    - workspace
+    - ssh
+    - devcontainer
+    maintainers:
+    - email: hello@ialejandro.rocks
+      name: ialejandro
+      url: https://ialejandro.rocks
+    name: dwpk
+    sources:
+    - https://github.com/devops-ia/helm-dwpk
+    - https://github.com/devops-ia/dwpk
+    type: application
+    urls:
+    - https://github.com/devops-ia/helm-dwpk/releases/download/v1.0.3/dwpk-1.0.3.tgz
+    version: 1.0.3
+  - annotations:
+      kubebuilder.io/generated-by: kubebuilder
+    apiVersion: v2
     appVersion: 1.0.4
     created: "2026-11-03T16:31:41.433838896Z"
     description: A Helm chart to deploy dwpk, a development workspace platform for
@@ -85,4 +113,4 @@ entries:
     urls:
     - https://github.com/devops-ia/helm-dwpk/releases/download/v1.0.0/dwpk-1.0.0.tgz
     version: 1.0.0
-generated: "2026-11-03T16:31:41.433856649Z"
+generated: "2026-12-05T20:38:31.864137323Z"
